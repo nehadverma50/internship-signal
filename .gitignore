@@ -1,0 +1,76 @@
+# Dependencies and package-manager state
+/node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+/.npm-cache/
+
+# Framework and build output
+/.next/
+/dist/
+/out/
+/.vercel/
+/.wrangler/
+next-env.d.ts
+*.tsbuildinfo
+
+# Tests and local caches
+/coverage/
+/.cache/
+/.pytest_cache/
+/.ruff_cache/
+/.turbo/
+/tmp/
+/temp/
+**/__pycache__/
+*.py[cod]
+
+# Generated and candidate-specific artifacts
+/artifacts/
+/generated/
+/output/
+/private/
+/resumes/
+*.pdf
+
+# Local databases and journals
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Environment variables, credentials, and private keys
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editors, operating systems, and local agent state
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.idea/
+/.vscode/
+/.agents/
+/.codex/
